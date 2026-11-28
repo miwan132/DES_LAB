@@ -1,7 +1,6 @@
 #include "twi1.h"
 
 #include <avr/io.h>
-#include <util/delay.h>
 
 #define TWI1_TIMEOUT 60000UL
 #define TWI1_FREQUENCY 100000UL
@@ -14,7 +13,7 @@
  */
 static int8_t twi1_wait(void)
 {
-	uint32_t timeout = TWI1_TIMEOUT;
+	uint16_t timeout = TWI1_TIMEOUT;
 
 	while (!(TWCR1 & (1 << TWINT1)))
 	{
@@ -113,7 +112,7 @@ void twi1_stop(void)
 {
 	TWCR1 = (1 << TWINT1) | (1 << TWSTO1) | (1 << TWEN1);
 
-	uint32_t timeout = TWI1_TIMEOUT;
+	uint16_t timeout = TWI1_TIMEOUT;
 	while ((TWCR1 & (1 << TWSTO1)) && timeout-- > 0)
 	{
 	}

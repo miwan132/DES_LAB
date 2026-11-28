@@ -1,5 +1,5 @@
-#ifndef TWI_H
-#define TWI_H
+#ifndef TWI1_H
+#define TWI1_H
 
 #include <stdint.h>
 

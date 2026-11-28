@@ -1,7 +1,6 @@
 #include "bmp280.h"
 #include "twi1.h"
 
-#include <avr/io.h>
 #include <util/delay.h>
 
 #include "BMP2-Sensor-API-master/bmp2.h"

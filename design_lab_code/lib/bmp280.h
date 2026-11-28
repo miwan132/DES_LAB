@@ -2,7 +2,6 @@
 #define BMP280_H
 
 #include <stdint.h>
-
 #define BMP280_OK 0
 
 int8_t bmp280_port_init(void);

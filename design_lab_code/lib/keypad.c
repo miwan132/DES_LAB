@@ -9,6 +9,13 @@ static const uint8_t keypad_map[4][4] = {
 /*PE2*/	   {13, 14, 15, 16}   // S13 S14 S15 S16
 };
 
+void keypad_init(void)
+{
+	DDRC |= 0b00000011;
+	DDRE |= 0b00001100;
+	PORTC |= 0b00111111;
+}
+
 static void keypad_select_row(uint8_t row)
 {
 	PORTC |= 0b00000011;
@@ -29,6 +36,7 @@ uint8_t keypad_position(void)
 	for (uint8_t row = 0; row < 4; row++)
 	{
 		keypad_select_row((uint8_t)(row));
+		__asm__ __volatile__("nop");
 
 		for (uint8_t col = 0; col < 4; col++)
 		{
