@@ -4888,12 +4888,20 @@
 		(uuid "45e258c3-eb62-4208-839f-1770ae8f05c8")
 	)
 	(no_connect
+		(at 356.87 121.92)
+		(uuid "58386728-9a96-4f72-bb3e-af09574f6a49")
+	)
+	(no_connect
 		(at 397.51 48.26)
 		(uuid "5f1708b4-c908-4726-bca5-f36aec6b9ded")
 	)
 	(no_connect
 		(at 275.59 77.47)
 		(uuid "6bcd5791-7ae7-475c-a9dd-6bb62a7c3d92")
+	)
+	(no_connect
+		(at 356.87 119.38)
+		(uuid "6bfee209-e978-4083-907e-8ba611306994")
 	)
 	(no_connect
 		(at 397.51 45.72)
@@ -4912,7 +4920,7 @@
 		(uuid "b390c3db-a9d5-4efb-ac98-7cca5d961811")
 	)
 	(no_connect
-		(at 294.64 130.81)
+		(at 300.99 121.92)
 		(uuid "e211bd00-33cb-4bfc-a5a0-fd398c1ceb18")
 	)
 	(no_connect
@@ -5183,16 +5191,6 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 121.92) (xy 300.99 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d41f85f-4779-4fd3-afe6-44311b3a8f80")
-	)
-	(wire
-		(pts
 			(xy 87.63 219.71) (xy 87.63 204.47)
 		)
 		(stroke
@@ -5213,7 +5211,7 @@
 	)
 	(wire
 		(pts
-			(xy 389.89 124.46) (xy 389.89 130.81)
+			(xy 377.19 124.46) (xy 377.19 130.81)
 		)
 		(stroke
 			(width 0)
@@ -5443,7 +5441,7 @@
 	)
 	(wire
 		(pts
-			(xy 403.86 138.43) (xy 403.86 143.51)
+			(xy 391.16 138.43) (xy 391.16 143.51)
 		)
 		(stroke
 			(width 0)
@@ -5660,16 +5658,6 @@
 			(type default)
 		)
 		(uuid "4d647179-e1c5-4fc5-9dda-c9a2b84b7452")
-	)
-	(wire
-		(pts
-			(xy 294.64 123.19) (xy 294.64 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e010003-22b6-40cb-bb72-ca3b59f8bfde")
 	)
 	(wire
 		(pts
@@ -5903,7 +5891,7 @@
 	)
 	(wire
 		(pts
-			(xy 403.86 121.92) (xy 403.86 130.81)
+			(xy 391.16 121.92) (xy 391.16 130.81)
 		)
 		(stroke
 			(width 0)
@@ -5983,7 +5971,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 114.3) (xy 398.78 114.3)
+			(xy 356.87 114.3) (xy 386.08 114.3)
 		)
 		(stroke
 			(width 0)
@@ -6713,7 +6701,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 116.84) (xy 384.81 116.84)
+			(xy 356.87 116.84) (xy 372.11 116.84)
 		)
 		(stroke
 			(width 0)
@@ -6793,7 +6781,7 @@
 	)
 	(wire
 		(pts
-			(xy 389.89 138.43) (xy 389.89 143.51)
+			(xy 377.19 138.43) (xy 377.19 143.51)
 		)
 		(stroke
 			(width 0)
@@ -7251,7 +7239,7 @@
 		)
 		(uuid "0213de0d-7641-42e3-9c14-48f0238d8f94")
 	)
-	(label "PE2"
+	(label "PE0"
 		(at 175.26 46.99 0)
 		(effects
 			(font
@@ -7472,17 +7460,7 @@
 		(uuid "59771c11-d2ce-4a61-b8a8-046ab1b530d8")
 	)
 	(label "VCC"
-		(at 381 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5adb0c23-06df-475d-a5bc-4d0201ae52f0")
-	)
-	(label "VCC"
-		(at 408.94 114.3 0)
+		(at 396.24 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7622,7 +7600,7 @@
 		(uuid "7872eb4a-f60e-464c-9c59-01d5bc774799")
 	)
 	(label "VCC"
-		(at 394.97 116.84 0)
+		(at 382.27 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7711,7 +7689,7 @@
 		)
 		(uuid "9467b958-c790-4192-8c8c-e336fff7d92e")
 	)
-	(label "VCC"
+	(label "3.3V"
 		(at 179.07 25.4 180)
 		(effects
 			(font
@@ -7742,7 +7720,7 @@
 		(uuid "9ba1f579-437b-4aae-8e5a-098c05a80507")
 	)
 	(label "PB1"
-		(at 389.89 143.51 90)
+		(at 377.19 143.51 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7872,7 +7850,7 @@
 		(uuid "c0b6e55b-fc2a-4417-bf16-06d6249cb77f")
 	)
 	(label "PB2"
-		(at 403.86 143.51 90)
+		(at 391.16 143.51 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8003,7 +7981,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:BC327")
-		(at 403.86 116.84 90)
+		(at 391.16 116.84 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8014,7 +7992,7 @@
 		(fields_autoplaced yes)
 		(uuid "033fcd5e-e3be-4013-9cee-0e01491ee40d")
 		(property "Reference" "Q6"
-			(at 403.86 107.95 90)
+			(at 391.16 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8024,7 +8002,7 @@
 			)
 		)
 		(property "Value" "BC327"
-			(at 403.86 110.49 90)
+			(at 391.16 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8034,7 +8012,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 405.765 111.76 0)
+			(at 393.065 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8047,7 +8025,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.onsemi.com/pub_link/Collateral/BC327-D.PDF"
-			(at 403.86 116.84 0)
+			(at 391.16 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8059,7 +8037,7 @@
 			)
 		)
 		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
-			(at 403.86 116.84 0)
+			(at 391.16 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8070,7 +8048,7 @@
 			)
 		)
 		(property "Sim.Device" "PNP"
-			(at 403.86 116.84 0)
+			(at 391.16 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8081,7 +8059,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=C 2=B 3=E"
-			(at 403.86 116.84 0)
+			(at 391.16 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10808,7 +10786,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 38.1 33.02 270)
+		(at 38.1 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10819,25 +10797,25 @@
 		(fields_autoplaced yes)
 		(uuid "8630ce21-8fa3-4881-b539-b3be0f5b7010")
 		(property "Reference" "D2"
-			(at 40.64 30.1624 90)
+			(at 41.91 33.3374 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 40.64 32.7024 90)
+			(at 41.91 35.8774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
@@ -10901,7 +10879,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 403.86 134.62 180)
+		(at 391.16 134.62 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10911,7 +10889,7 @@
 		(dnp no)
 		(uuid "878275c9-03c9-421d-afc3-bdbb0816cc6c")
 		(property "Reference" "R28"
-			(at 401.828 133.858 0)
+			(at 389.128 133.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10922,7 +10900,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 401.066 135.89 0)
+			(at 388.366 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10933,7 +10911,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 405.638 134.62 90)
+			(at 392.938 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10944,7 +10922,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 403.86 134.62 0)
+			(at 391.16 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10955,7 +10933,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 403.86 134.62 0)
+			(at 391.16 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11061,7 +11039,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 389.89 134.62 180)
+		(at 377.19 134.62 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11071,7 +11049,7 @@
 		(dnp no)
 		(uuid "8f57d45e-b849-478f-8bae-6b62e450392a")
 		(property "Reference" "R27"
-			(at 387.858 133.604 0)
+			(at 375.158 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11082,7 +11060,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 387.096 135.89 0)
+			(at 374.396 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11093,7 +11071,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 391.668 134.62 90)
+			(at 378.968 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11104,7 +11082,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 389.89 134.62 0)
+			(at 377.19 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11115,7 +11093,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 389.89 134.62 0)
+			(at 377.19 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11221,7 +11199,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:BC327")
-		(at 389.89 119.38 90)
+		(at 377.19 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11232,7 +11210,7 @@
 		(fields_autoplaced yes)
 		(uuid "943f5f17-b129-487d-9139-0e84c2613b3d")
 		(property "Reference" "Q5"
-			(at 389.89 110.49 90)
+			(at 377.19 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11242,7 +11220,7 @@
 			)
 		)
 		(property "Value" "BC327"
-			(at 389.89 113.03 90)
+			(at 377.19 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11252,7 +11230,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 391.795 114.3 0)
+			(at 379.095 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11265,7 +11243,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.onsemi.com/pub_link/Collateral/BC327-D.PDF"
-			(at 389.89 119.38 0)
+			(at 377.19 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11277,7 +11255,7 @@
 			)
 		)
 		(property "Description" "0.8A Ic, 45V Vce, PNP Transistor, TO-92"
-			(at 389.89 119.38 0)
+			(at 377.19 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11288,7 +11266,7 @@
 			)
 		)
 		(property "Sim.Device" "PNP"
-			(at 389.89 119.38 0)
+			(at 377.19 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11299,7 +11277,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=C 2=B 3=E"
-			(at 389.89 119.38 0)
+			(at 377.19 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11415,7 +11393,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 24.13 33.02 270)
+		(at 24.13 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11426,25 +11404,25 @@
 		(fields_autoplaced yes)
 		(uuid "a48696c1-56b2-4f04-8728-09e091deec91")
 		(property "Reference" "D1"
-			(at 26.67 30.1624 90)
+			(at 27.94 33.3374 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 26.67 32.7024 90)
+			(at 27.94 35.8774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
@@ -12893,87 +12871,6 @@
 			(project "projekt_design_lab"
 				(path "/a8226253-8727-42cf-b1b6-4d1ac416099c"
 					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 294.64 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dc83f3fe-e9ab-40d5-8af9-79e16430eddb")
-		(property "Reference" "R29"
-			(at 296.418 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220"
-			(at 296.164 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 292.862 127 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 294.64 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 294.64 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3f9fd5e9-a716-4c8c-8ddc-a81a8fed22c7")
-		)
-		(pin "2"
-			(uuid "491053e3-2d63-4d44-a223-9fafdd708256")
-		)
-		(instances
-			(project "projekt_design_lab"
-				(path "/a8226253-8727-42cf-b1b6-4d1ac416099c"
-					(reference "R29")
 					(unit 1)
 				)
 			)
